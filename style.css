@@ -1,0 +1,60 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container {
+    background-image: url("flower.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    align-items: center;
+    flex-direction: column;
+    position: fixed;
+}
+
+input{
+    height: 66px;
+    border: none;
+    border-radius: 20%;
+    font-size: 23px;
+    text-align: center;
+}
+
+label {
+    color: white;
+    margin-bottom: 23px;
+    font-size: 23px;
+    font-size: 30px;
+}
+
+button {
+    margin-top: 23px;
+    height: 73px;
+    width: 230px;
+    border-radius: 23px;
+    border: none;
+    background-color: goldenrod;
+    color: white;
+    font-weight: bold;
+    font-size: 23px;
+}
+
+#result {
+    margin-top: 25px;
+    padding: 20px 30px;
+    width: 300px;
+    min-height: 100px;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px); 
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
